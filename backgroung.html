@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+
+       #a{
+        background-color: rgb(100,50,60);
+        color:rgb(255,255,255);
+       }
+
+       #b{
+        background-color: silver;
+       }
+          #c{
+            background-color: rgba(60,100,50,0.6);
+          }
+          #d{
+            background-image: url('./images/back1.png');
+           background-repeat:repeat; /*no-repeat;*/
+
+           background-size: 100%;/*cover*/
+          }
+
+          #e{
+            height:200px;
+            background-image: url('./images/back2.png');
+            background-repeat: repeat-x;
+            border:1px solid black;
+          }
+          #f{
+            border:1px solid black;
+            height:450px;
+            background-image: url('./images/back3.png');
+            background-repeat: no-repeat;
+            background-position:center bottom;
+          }
+    </style>
+</head>
+<body>
+<p style="background-color: lightskyblue;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam, laborum.</p>
+<p id="a">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime id voluptatum iste?</p>
+<div id="b">
+    this a text inside div element
+    <p id="c">this p has it's own back color</p>
+    we are still in the div element
+</div>
+<h1 id="d">Background image</h1>
+<h1 id="e">Background image avec repeat X</h1>
+<div id="f">
+    <h1>background size and background position</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque quisquam est quia aperiam.</p>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe?</p>
+</div>
+</body>
+</html>
